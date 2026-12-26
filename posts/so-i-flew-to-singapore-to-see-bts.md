@@ -19,9 +19,9 @@ Well, my seat was a little too far for me to make a proper assessment of whether
 
 During ticket selling, I was really eyeing the VIP tickets. But then I had to be realistic about my circumstances. Standing at a very Filipino height of 5'2", I figured I'd probably end up paying VIP prices for a close-up view of the backs of taller ARMYs and their phones. So, in hindsight, my bleacher seat was probably a wise decision. I had a good view, a proper seat, and didn't have to spend the entire concert standing on my toes. At this age, we have to consider these things.
 
-<figure style="margin: 24px 0; text-align: center;">
-  <img src="/images/bts-singapore-concert-experience.png" alt="View of the BTS concert stage from my bleacher seat in Singapore" style="width: 100%; border-radius: 8px;">
-  <figcaption style="font-size: 0.85rem; color: #777; margin-top: 8px;">My view for the night. My knees and I were quite happy with this arrangement.</figcaption>
+<figure style="float: none !important; clear: both; display: block; width: 100% !important; max-width: 100% !important; margin: 24px auto !important; text-align: center;">
+  <img src="/images/bts-singapore-national-stadium.jpg" alt="BTS concert at the National Stadium in Singapore" style="float: none !important; display: block; width: 100% !important; max-width: 100% !important; height: auto; margin: 0 auto; border-radius: 8px;">
+  <figcaption style="font-size: 0.85rem; color: #777; margin-top: 8px;">From watching them on a screen to finally being here. 💜</figcaption>
 </figure>
 
 ## "How do they sound live?"
