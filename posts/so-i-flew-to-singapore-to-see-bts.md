@@ -19,8 +19,8 @@ Well, my seat was a little too far for me to make a proper assessment of whether
 
 During ticket selling, I was really eyeing the VIP tickets. But then I had to be realistic about my circumstances. Standing at a very Filipino height of 5'2", I figured I'd probably end up paying VIP prices for a close-up view of the backs of taller ARMYs and their phones. So, in hindsight, my bleacher seat was probably a wise decision. I had a good view, a proper seat, and didn't have to spend the entire concert standing on my toes. At this age, we have to consider these things.
 
-<figure style="margin: 24px 0; text-align: center;">
-  <img src="/images/bts-singapore-concert-experience.png" alt="View of the BTS concert stage from my bleacher seat in Singapore" style="width: 100%; border-radius: 8px;">
+<figure style="float: none !important; clear: both; display: block; width: 100% !important; max-width: 100% !important; margin: 24px auto !important; text-align: center;">
+  <img src="/images/bts-singapore-concert-experience.png" alt="View of the BTS concert stage from my bleacher seat in Singapore" style="float: none !important; display: block; width: 100% !important; max-width: 100% !important; height: auto; margin: 0 auto !important; border-radius: 8px;">
   <figcaption style="font-size: 0.85rem; color: #777; margin-top: 8px;">My view for the night. My knees and I were quite happy with this arrangement.</figcaption>
 </figure>
 
@@ -70,8 +70,8 @@ The concert was scheduled for 7 PM. We left our hotel at 2:30 PM, thinking we'd 
 
 We lined up to enter the stadium at around 4:30 PM. Fifteen minutes later, we were already seated. No unnecessary stress, no exhausting wait, and no need to mentally prepare myself for a battle with thousands of other concertgoers. The show ended at exactly 9:30 PM. By 10:15 PM, we were already back at our hotel.
 
-<figure style="margin: 24px auto; text-align: center; max-width: 420px;">
-  <img src="/images/bts-singapore-after-concert.png" alt="Our elevator photo back at the hotel after the BTS concert in Singapore" style="width: 100%; border-radius: 8px;">
+<figure style="float: none !important; clear: both; display: block; width: 100% !important; max-width: 420px !important; margin: 24px auto !important; text-align: center;">
+  <img src="/images/bts-singapore-after-concert.png" alt="Our elevator photo back at the hotel after the BTS concert in Singapore" style="float: none !important; display: block; width: 100% !important; max-width: 100% !important; height: auto; margin: 0 auto !important; border-radius: 8px;">
   <figcaption style="font-size: 0.85rem; color: #777; margin-top: 8px;">Back at the hotel, 45 minutes after the concert. In the Philippines, we'd probably still be in the parking building. 😂</figcaption>
 </figure>
 
@@ -83,8 +83,8 @@ What I appreciated most was that attending the concert didn't feel like an endur
 
 Now, am I saying Singapore is perfect? Of course not. Before anyone accuses me of romanticizing another country after spending only a few days there, let me present Exhibit A.
 
-<figure style="margin: 24px auto; text-align: center; max-width: 420px;">
-  <img src="/images/singapore-bugis-dead-rat.jpg" alt="A dead rat in an alley on our way to Bugis Junction in Singapore" style="width: 100%; border-radius: 8px;">
+<figure style="float: none !important; clear: both; display: block; width: 100% !important; max-width: 420px !important; margin: 24px auto !important; text-align: center;">
+  <img src="/images/singapore-bugis-dead-rat.jpg" alt="A dead rat in an alley on our way to Bugis Junction in Singapore" style="float: none !important; display: block; width: 100% !important; max-width: 100% !important; height: auto; margin: 0 auto !important; border-radius: 8px;">
   <figcaption style="font-size: 0.85rem; color: #777; margin-top: 8px;">Exhibit A: Spotted in an alley on our way to Bugis Junction.</figcaption>
 </figure>
 
