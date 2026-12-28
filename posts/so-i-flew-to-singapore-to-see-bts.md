@@ -28,7 +28,13 @@ During ticket selling, I was really eyeing the VIP tickets. But then I had to be
 
 Insanely good. Now, this I can confidently answer. There's a noticeable difference between hearing them through your phone or TV speakers and actually hearing them live. The sound was crisp, clear, powerful, and just so much better in person. And then there's the sound of thousands of ARMYs singing and cheering in unison every chance they get. You could literally hear the happiness in that stadium, and that's something no concert video can fully capture.
 
-A little tip for anyone planning to attend a concert: invest in a good pair of high-quality earplugs specifically designed for concerts and live music. Not the ones typically used at construction sites, but the ones that reduce the volume while preserving the clarity of the music. My best friend didn't have a pair, and her ears were still ringing the morning after. Trust me, you can enjoy the music without sacrificing your hearing in the process.
+A little tip for anyone planning to attend a concert: invest in a good pair of earplugs specifically designed for concerts and live music. Not the ones typically used at construction sites, but the ones that reduce the volume while preserving the clarity of the music.
+
+I used the [Loop Experience 2 earplugs](https://s.shopee.ph/907tQO3iGF), which offer certain dB of noise reduction (SNR) and are reusable. My best friend didn't have a pair, and her ears were still ringing the morning after. Trust me, you can enjoy the music without sacrificing your hearing in the process. At this age, I'd like to preserve whatever hearing I have left for future BTS concerts. 😂
+
+If you're planning to attend a concert anytime soon, you can <a href="https://s.shopee.ph/907tQO3iGF" target="_blank" rel="sponsored noopener noreferrer">check them out on Shopee here</a>.
+
+*Affiliate disclosure: I may earn a small commission if you purchase through the links above, at no extra cost to you.*
 
 ## "Pictures and videos, please!"
 
